@@ -146,6 +146,7 @@ describe("retry cap appears everywhere retry guidance appears in the docs", () =
     "README.md",
     "skills/livecheck/SKILL.md",
     "skills/livecheck/rules/getting-started.md",
+    "skills/snapprice-pricing/SKILL.md",
     "mcp/skills/livecheck/SKILL.md",
     "mcp/skills/livecheck/rules/getting-started.md",
   ];
