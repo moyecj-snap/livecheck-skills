@@ -44,7 +44,7 @@ Setup (CLI install, wallet, funding) is the same as for the `livecheck` skill: s
 
 ## What you get back
 
-An estimated market value: `price.low`, `price.typical`, `price.high`, `sample_size`, `basis` (`active_listings`), `confidence` (`low` or `medium`), and `take_home_at_typical` for six marketplaces, with `fee_table_version` and `as_of`. `/v1/deal` adds `live`, `checked_at`, `discount_pct`, `verdict` and a resale section, a verdict (great_deal, good_deal, fair_price, overpriced, or unclear with a reason and next step when the market estimate is too uncertain). Add "item" with the exact model to price a listing precisely.
+An estimated market value: `price.low`, `price.typical`, `price.high`, `sample_size`, `basis` (`active_listings`), `confidence` (`low` or `medium`), and `take_home_at_typical` for six marketplaces, with `fee_table_version` and `as_of`. `/v1/deal` adds `live`, `checked_at`, `discount_pct`, `verdict` and a resale section: a verdict (great_deal, good_deal, fair_price, overpriced, or unclear with a reason and next step when the market estimate is too uncertain). Add "item" with the exact model to price a listing precisely.
 
 ## Charging
 
