@@ -57,3 +57,4 @@ Not charged means the payment is never settled, so there is nothing to refund. T
 - Say "estimated market value", not "sold price". Show `as_of` and `sample_size` when you report a number.
 - Use `condition` when you know it; the estimate depends on it.
 - `/v1/deal` words: live, closed or sold out, status unknown.
+- If verdict is unclear, read next_step and call again with item set to the exact model and what's included.
